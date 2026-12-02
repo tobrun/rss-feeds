@@ -13,7 +13,31 @@
       <link>https://www.perplexity.ai/hub/blog</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 06:57:49 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 20:56:13 +0000</lastBuildDate>
+    <item>
+      <title>Introducing Code Mode in the Agent API</title>
+      <link>https://www.perplexity.ai/hub/blog/introducing-code-mode-in-the-agent-api</link>
+      <description>Introducing Code Mode in the Agent API</description>
+      <guid isPermaLink="false">https://www.perplexity.ai/hub/blog/introducing-code-mode-in-the-agent-api</guid>
+      <category>Blog</category>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How Perplexity defended against an autonomous AI attacker</title>
+      <link>https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker</link>
+      <description>How Perplexity defended against an autonomous AI attacker</description>
+      <guid isPermaLink="false">https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker</guid>
+      <category>Blog</category>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI tokens explained: the cost of every AI prompt</title>
+      <link>https://www.perplexity.ai/hub/blog/ai-tokens</link>
+      <description>AI tokens explained: the cost of every AI prompt</description>
+      <guid isPermaLink="false">https://www.perplexity.ai/hub/blog/ai-tokens</guid>
+      <category>Blog</category>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Comet Browser vs. Google Chrome: How they compare, who each is best for, and why you might switch</title>
       <link>https://www.perplexity.ai/hub/blog/comet-browser-vs-chrome</link>
