@@ -1,10 +1,13 @@
 import argparse
+import re
+from urllib.parse import urljoin
 
+from bs4 import BeautifulSoup
 from feedgen.feed import FeedGenerator
 
+from dates import parse_date
 from dynamic_pages import fetch_rendered
-from feed_history import load_feed_history, merge_feed_history
-from html_cards import parse_dated_cards
+from feed_history import load_feed_history, merge_feed_history, require_posts
 from utils import (
     deserialize_entries,
     load_cache,
@@ -20,16 +23,86 @@ logger = setup_logging()
 
 FEED_NAME = "xainews"
 BLOG_URL = "https://x.ai/news"
+# x.ai/news redirects to the company site; product posts moved to grok.com.
+LISTING_URLS = (BLOG_URL, "https://grok.com/news")
+ARTICLE_SELECTOR = "a[href*='/news/']"
+HEADING_SELECTOR = "h1, h2, h3, h4"
+# Title position in cards without a heading, relative to the article link:
+# x.ai list row, grok.com list teaser, grok.com lead story.
+SPAN_TITLE_SELECTORS = (
+    ":scope > span:has(> span > time) + span",
+    ":scope > time + span > span:nth-of-type(2)",
+    ":scope > span > span:first-child > span:nth-of-type(2)",
+)
+DATE_TEXT = re.compile(r"\b(?:\d{1,2} [A-Za-z]{3,9} \d{4}|[A-Za-z]{3,9}\.? \d{1,2},? \d{4})\b")
 
 
 def fetch_news_content(url=BLOG_URL):
     """Load news links through the shared dynamic-page fetcher."""
-    return fetch_rendered(url, "a[href*='/news/']:has(h3), a[href*='/news/']:has(h2)")
+    return fetch_rendered(url, ARTICLE_SELECTOR)
 
 
-def parse_news_html(html_content):
-    """Read semantic article cards using the common dated-card parser."""
-    return [{**post, "category": "News"} for post in parse_dated_cards(html_content, 'a[href*="/news/"]', BLOG_URL)]
+def article_slug(link):
+    """Identify an article across the domains it has been published under."""
+    return link.rstrip("/").rsplit("/", 1)[-1]
+
+
+def parse_news_html(html_content, base_url=BLOG_URL):
+    """Read dated article cards from either news listing.
+
+    How:
+    1. Take the list item around each article link when it holds only that article.
+    2. Read the title from a heading, or from the known span layouts.
+    3. Skip links without a title or date, such as the model release timeline.
+    """
+    posts = {}
+    for anchor in BeautifulSoup(html_content, "html.parser").select(ARTICLE_SELECTOR):
+        card = anchor.find_parent(["li", "article"])
+        if card is None or len({a["href"] for a in card.select(ARTICLE_SELECTOR)}) > 1:
+            card = anchor
+        title_node = card.select_one(HEADING_SELECTOR)
+        summary_node = None
+        if title_node is None:
+            title_node = next(filter(None, (anchor.select_one(s) for s in SPAN_TITLE_SELECTORS)), None)
+            if title_node is None:
+                continue
+            summary_node = title_node.find_next_sibling("span")
+        time = card.select_one("time[datetime]")
+        match = DATE_TEXT.search(card.get_text(" ", strip=True))
+        if not (time or match):
+            continue
+        title = title_node.get_text(" ", strip=True)
+        summary = summary_node.get_text(" ", strip=True) if summary_node else ""
+        link = urljoin(base_url, anchor["href"])
+        posts[link] = {
+            "title": title,
+            "link": link,
+            "date": parse_date(time["datetime"] if time else match.group()),
+            "description": summary or title,
+            "category": "News",
+        }
+    return list(posts.values())
+
+
+def keep_published_identity(posts, history):
+    """Carry GUIDs and richer descriptions over from already published items."""
+    published = {article_slug(entry["link"]): entry for entry in history}
+    for post in posts:
+        previous = published.get(article_slug(post["link"]))
+        if previous:
+            post["guid"] = previous.get("guid") or previous["link"]
+            if post["description"] == post["title"]:
+                post["description"] = previous["description"]
+    return posts
+
+
+def fetch_new_articles():
+    """Collect both listings; either one yielding nothing fails the run."""
+    posts = {}
+    for url in LISTING_URLS:
+        for post in require_posts(parse_news_html(fetch_news_content(url), url)):
+            posts.setdefault(article_slug(post["link"]), post)
+    return list(posts.values())
 
 
 def generate_rss_feed(articles):
@@ -76,15 +149,8 @@ def main(full_reset=False):
         else:
             logger.info("Running incremental update")
 
-        # Fetch news content using Selenium (xAI is JS-rendered)
-        html_content = fetch_news_content()
-
-        # Parse articles from HTML
-        new_articles = parse_news_html(html_content)
-
-        if not new_articles:
-            logger.warning("No articles found!")
-            return False
+        # Both listings are JS-rendered
+        new_articles = keep_published_identity(fetch_new_articles(), load_feed_history(FEED_NAME))
 
         # Merge with cache or use fresh articles
         if cached_articles and not full_reset:
