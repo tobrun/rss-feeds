@@ -13,14 +13,22 @@
       <link>https://www.perplexity.ai/hub/blog</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 20:56:13 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 22:31:46 +0000</lastBuildDate>
+    <item>
+      <title>Prompt bloat: causes, costs, and fixes</title>
+      <link>https://www.perplexity.ai/hub/blog/prompt-bloat</link>
+      <description>Prompt bloat: causes, costs, and fixes</description>
+      <guid isPermaLink="false">https://www.perplexity.ai/hub/blog/prompt-bloat</guid>
+      <category>Blog</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Introducing Code Mode in the Agent API</title>
       <link>https://www.perplexity.ai/hub/blog/introducing-code-mode-in-the-agent-api</link>
       <description>Introducing Code Mode in the Agent API</description>
       <guid isPermaLink="false">https://www.perplexity.ai/hub/blog/introducing-code-mode-in-the-agent-api</guid>
       <category>Blog</category>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>How Perplexity defended against an autonomous AI attacker</title>
