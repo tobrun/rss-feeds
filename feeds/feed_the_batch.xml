@@ -8,7 +8,17 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 27 Nov 2026 16:31:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 16:31:11 +0000</lastBuildDate>
+    <item>
+      <title>Building Agent Harnesses, Proving the Riemann Hypothesis, GPT-6.2 Astra, Java Security Holes, Video Model Physics</title>
+      <link>https://www.deeplearning.ai/the-batch/issue-382</link>
+      <description>The Batch News &amp; Insights: We just launched “Agent Harness Engineering” on DeepLearning.AI, a short course that teaches the basics of building an agent harness in about an hour.</description>
+      <guid isPermaLink="false">https://www.deeplearning.ai/the-batch/issue-382</guid>
+      <category>The Batch Newsletter</category>
+      <category>Dec 04, 2026</category>
+      <category>issue-382</category>
+      <pubDate>Fri, 04 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Google Orchestrator, llama.cpp 1.0, The "Token Tax," and Agent Messaging</title>
       <link>https://www.deeplearning.ai/the-batch/issue-381</link>
