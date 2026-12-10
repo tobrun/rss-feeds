@@ -8,14 +8,43 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 16:03:09 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:03:13 +0000</lastBuildDate>
     <item>
-      <title>Compliance API now shows Microsoft Purview sensitivity labels in beta</title>
-      <link>https://claude.com/changelog/compliance-api-sensitivity-labels-beta</link>
-      <description>In beta, eligible Claude Enterprise organizations can now get the Microsoft Purview sensitivity labels of uploaded files through the Compliance API.</description>
-      <guid isPermaLink="false">changelog-compliance-api-sensitivity-labels-beta</guid>
-      <category>Beta</category>
+      <title>Claude Duet is out of research preview</title>
+      <link>https://claude.com/changelog/claude-duet-out-of-research-preview</link>
+      <description>Claude Duet, our proactive agent that checks connected tools like your email and calendar and picks up tasks without waiting to be asked, is out of research preview. Available on Pro, Max, Ultra, and Team plans.</description>
+      <guid isPermaLink="false">changelog-claude-duet-out-of-research-preview</guid>
       <category>Claude</category>
+      <category>Claude Duet</category>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Unified Claude now works with your own encryption keys</title>
+      <link>https://claude.com/changelog/unified-claude-works-with-cmek</link>
+      <description>Unified Claude now works with customer-managed encryption keys (CMEK).</description>
+      <guid isPermaLink="false">changelog-cowork-and-chat-for-hipaa-cmek</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Async tools let Claude keep working while tools run</title>
+      <link>https://claude.com/changelog/async-tools-keep-claude-working</link>
+      <description>Your app can now tell Claude a tool is still running and send the result later, so Claude can keep working while it waits.</description>
+      <guid isPermaLink="false">changelog-async-tools-keep-claude-working</guid>
+      <category>Generally available</category>
+      <category>Claude Platform</category>
+      <category>Claude Managed Agents</category>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Auto mode for custom tools in Claude Managed Agents</title>
+      <link>https://claude.com/changelog/auto-mode-for-custom-tools</link>
+      <description>Custom tools on Claude Managed Agents can now take any permission policy, auto included, in beta.</description>
+      <guid isPermaLink="false">changelog-auto-mode-for-custom-tools</guid>
+      <category>Beta</category>
+      <category>Claude Platform</category>
+      <category>Claude Managed Agents</category>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -38,20 +67,11 @@
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Unified Claude now works with your own encryption keys</title>
-      <link>https://claude.com/changelog/unified-claude-works-with-cmek</link>
-      <description>Unified Claude now works with customer-managed encryption keys (CMEK).</description>
-      <guid isPermaLink="false">changelog-cowork-and-chat-for-hipaa-cmek</guid>
-      <category>Generally available</category>
-      <category>Claude</category>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Microsoft 365 connector write tools turning on by default</title>
-      <link>https://claude.com/changelog/microsoft-365-write-tools-turning-on</link>
-      <description>Starting December 9, off-by-default Microsoft 365 write tools will gradually turn on with Always ask where the connector was first added before November 9.</description>
-      <guid isPermaLink="false">changelog-microsoft-365-write-tools-turning-on</guid>
-      <category>Generally available</category>
+      <title>Manage connector requests through the APIs</title>
+      <link>https://claude.com/changelog/admins-can-now-audit-connectors</link>
+      <description>In beta, admins on Enterprise plans can now manage connector requests and list their organization's connectors with the Admin API.</description>
+      <guid isPermaLink="false">changelog-admins-can-now-audit-connectors</guid>
+      <category>Beta</category>
       <category>Claude</category>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
@@ -65,14 +85,32 @@
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Async tools now keep Claude working</title>
-      <link>https://claude.com/changelog/async-tools-keep-claude-working</link>
-      <description>Your app can now tell Claude a tool is still running and send the result later, so Claude can keep working while it waits.</description>
-      <guid isPermaLink="false">changelog-async-tools-keep-claude-working</guid>
-      <category>Generally available</category>
-      <category>Claude Platform</category>
-      <category>Claude Managed Agents</category>
+      <title>Compliance API now shows Microsoft Purview sensitivity labels in beta</title>
+      <link>https://claude.com/changelog/compliance-api-sensitivity-labels-beta</link>
+      <description>In beta, eligible Claude Enterprise organizations can now get the Microsoft Purview sensitivity labels of uploaded files through the Compliance API.</description>
+      <guid isPermaLink="false">changelog-compliance-api-sensitivity-labels-beta</guid>
+      <category>Beta</category>
+      <category>Claude</category>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Microsoft 365 connector write tools turning on by default</title>
+      <link>https://claude.com/changelog/microsoft-365-write-tools-turning-on</link>
+      <description>Starting December 9, off-by-default Microsoft 365 write tools will gradually turn on with Always ask where the connector was first added before November 9.</description>
+      <guid isPermaLink="false">changelog-microsoft-365-write-tools-turning-on</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Tag in Slack is now generally available</title>
+      <link>https://claude.com/changelog/claude-tag-in-slack-is-generally-available</link>
+      <description>Claude Tag in Slack is now generally available on Team and Enterprise plans, so people can tag Claude in a channel it's been added to and hand it work.</description>
+      <guid isPermaLink="false">changelog-claude-tag-is-generally-available</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <category>Claude Tag</category>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Workload Authorization Grant is now available in beta</title>
@@ -97,16 +135,6 @@
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Claude Tag in Slack is now generally available</title>
-      <link>https://claude.com/changelog/claude-tag-in-slack-is-generally-available</link>
-      <description>Claude Tag in Slack is now generally available on Team and Enterprise plans, so people can tag Claude in a channel it's been added to and hand it work.</description>
-      <guid isPermaLink="false">changelog-claude-tag-is-generally-available</guid>
-      <category>Generally available</category>
-      <category>Claude</category>
-      <category>Claude Tag</category>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Intuit QuickBooks in Claude is now available</title>
       <link>https://claude.com/changelog/intuit-quickbooks-in-claude</link>
       <description>You can now add Intuit QuickBooks in Claude, a plugin for categorizing transactions, reconciling accounts, and managing bills in QuickBooks.</description>
@@ -122,6 +150,23 @@
       <guid isPermaLink="false">changelog-cyber-safeguards-cryptanalysis</guid>
       <category>Claude</category>
       <category>Claude Platform</category>
+      <category>Claude Code</category>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cowork usage tags are now in beta on third-party clouds</title>
+      <link>https://claude.com/changelog/usage-tags-desktop-third-party-clouds-beta</link>
+      <description>Admins running Claude Desktop on a third-party cloud can now see usage by Cowork project tag, such as client, in beta.</description>
+      <guid isPermaLink="false">changelog-usage-tags-desktop-third-party-clouds-beta</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Admins can now lock effort level in Claude Code</title>
+      <link>https://claude.com/changelog/lock-effort-level</link>
+      <description>Admins can now lock the effort level for everyone in their organization in Claude Code through managed settings.</description>
+      <guid isPermaLink="false">changelog-lock-effort-level</guid>
       <category>Claude Code</category>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
@@ -143,6 +188,14 @@
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>New Look is now available in Claude Code for VS Code</title>
+      <link>https://claude.com/changelog/vs-code-new-look</link>
+      <description>The Claude Code extension for VS Code now has a redesigned chat panel and sessions list, on by default for new installs.</description>
+      <guid isPermaLink="false">changelog-vs-code-new-look</guid>
+      <category>Claude Code</category>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Inference hooks can now check uploaded files</title>
       <link>https://claude.com/changelog/inference-hooks-check-uploaded-files</link>
       <description>File checks, now in beta for Inference hooks, let your organization's endpoint deny covered file uploads in claude.ai before Claude stores them.</description>
@@ -152,15 +205,6 @@
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Add connectors from your terminal</title>
-      <link>https://claude.com/changelog/add-connectors-from-your-terminal</link>
-      <description>On paid plans, you can now add a remote MCP server to your claude.ai account as a connector, right from your terminal in Claude Code.</description>
-      <guid isPermaLink="false">changelog-add-connectors-from-your-terminal</guid>
-      <category>Claude</category>
-      <category>Claude Code</category>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Manage the Claude Platform with Terraform</title>
       <link>https://claude.com/changelog/manage-claude-platform-with-terraform</link>
       <description>The Anthropic Terraform provider is now available in beta, so you can manage Claude Platform resources as code.</description>
@@ -168,6 +212,15 @@
       <category>Beta</category>
       <category>Claude Platform</category>
       <category>Claude Managed Agents</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Add connectors from your terminal</title>
+      <link>https://claude.com/changelog/add-connectors-from-your-terminal</link>
+      <description>On paid plans, you can now add a remote MCP server to your claude.ai account as a connector, right from your terminal in Claude Code.</description>
+      <guid isPermaLink="false">changelog-add-connectors-from-your-terminal</guid>
+      <category>Claude</category>
+      <category>Claude Code</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -243,6 +296,14 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Owners can now limit linked GitHub accounts in Claude Code on the web</title>
+      <link>https://claude.com/changelog/github-org-link-limits</link>
+      <description>In Claude Code on the web, Team and Enterprise Owners can now choose which GitHub organizations and personal accounts can be linked to their Claude organization.</description>
+      <guid isPermaLink="false">changelog-github-org-link-limits</guid>
+      <category>Claude Code</category>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Plugins page starts rolling out to Team plans</title>
       <link>https://claude.com/changelog/plugins-page-reaches-team-enterprise</link>
       <description>The Plugins page, one place to find, add, and manage what you add to Claude, is now rolling out to Team plans, with Enterprise plans to follow.</description>
@@ -267,6 +328,40 @@
       <guid isPermaLink="false">changelog-claude-code-projects-for-team</guid>
       <category>Beta</category>
       <category>Claude</category>
+      <category>Claude Code</category>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Mythos 5.2 is now available in AWS GovCloud (US)</title>
+      <link>https://claude.com/changelog/claude-mythos-5-2-in-aws-govcloud</link>
+      <description>U.S. public sector security teams can now apply to work with Claude Mythos 5.2 for cyber defense through Amazon Bedrock in AWS GovCloud (US).</description>
+      <guid isPermaLink="false">changelog-claude-mythos-5-2-in-aws-govcloud</guid>
+      <category>Claude Platform</category>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ask Claude from inside an artifact, now in beta</title>
+      <link>https://claude.com/changelog/ask-claude-inside-artifacts-beta</link>
+      <description>You can now ask Claude for changes without leaving an artifact, in a beta rolling out to some Pro, Max, and Ultra accounts.</description>
+      <guid isPermaLink="false">changelog-ask-claude-inside-artifacts-beta</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Local tools are now available in Claude Code cloud sessions</title>
+      <link>https://claude.com/changelog/local-folders-in-cloud-sessions</link>
+      <description>Claude Code cloud sessions can now run commands on your computer, in research preview on Pro, Max, and Ultra plans.</description>
+      <guid isPermaLink="false">changelog-for-claude-code-cloud-sessions</guid>
+      <category>Beta</category>
+      <category>Claude Code</category>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Local code reviews in Claude Code now follow REVIEW.md</title>
+      <link>https://claude.com/changelog/code-review-follows-review-md</link>
+      <description>Local code reviews in Claude Code now follow the review instructions your team keeps in the root REVIEW.md on your repository's default branch.</description>
+      <guid isPermaLink="false">changelog-code-review-follows-review-md</guid>
       <category>Claude Code</category>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -409,6 +504,16 @@
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Cyber Verification Program now takes constrained product applications</title>
+      <link>https://claude.com/changelog/cyber-verification-program-constrained-product-applications</link>
+      <description>The Cyber Verification Program (CVP) is accepting constrained product applications for Defense Access. Data retention is required.</description>
+      <guid isPermaLink="false">changelog-cyber-verification-program-constrained-product-applications</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <category>Claude Platform</category>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Computer use in beta for Team and Enterprise</title>
       <link>https://claude.com/changelog/computer-use-beta-team-enterprise</link>
       <description>Computer use is rolling out gradually in beta to Team and Enterprise plans, and it stays off until an Owner or Primary Owner turns it on for the organization.</description>
@@ -544,7 +649,7 @@
       <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Code Mode trims tool output</title>
+      <title>Code Mode trims tool output in Claude Code</title>
       <link>https://claude.com/changelog/claude-code-code-mode</link>
       <description>In Claude Code, Claude can now write JavaScript that calls your tools, including MCP tools, and reads back only what it needs, as an experimental opt-in.</description>
       <guid isPermaLink="false">changelog-claude-code-code-mode</guid>
@@ -781,7 +886,7 @@
       <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Agents no longer have to resend the whole conversation on every turn</title>
+      <title>Message threads send only new messages each turn</title>
       <link>https://claude.com/changelog/message-threads</link>
       <description>Long conversations and agent loops send smaller requests and get a lower time to first token. In public beta.</description>
       <guid isPermaLink="false">changelog-message-threads</guid>
@@ -1021,6 +1126,16 @@
       <link>https://claude.com/changelog/claude-duet-research-preview</link>
       <description>Claude Duet is a new app with Claude as a proactive agent. Access is by waitlist, starting with US Pro, Max, and Ultra subscribers.</description>
       <guid isPermaLink="false">changelog-claude-duet-research-preview</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <category>Claude Duet</category>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Duet can now pay with Link</title>
+      <link>https://claude.com/changelog/claude-duet-pays-with-link</link>
+      <description>Claude Duet can pay for purchases you approve with Link, Stripe's digital wallet, which you connect to get started.</description>
+      <guid isPermaLink="false">changelog-claude-duet-pays-with-link</guid>
       <category>Beta</category>
       <category>Claude</category>
       <category>Claude Duet</category>
@@ -1278,6 +1393,14 @@
       <pubDate>Mon, 05 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Claude for Intune is now available</title>
+      <link>https://claude.com/changelog/claude-for-intune</link>
+      <description>Organizations that manage iPhones and iPads with Microsoft Intune can now give employees a managed Claude app on both company and personal devices.</description>
+      <guid isPermaLink="false">changelog-claude-for-intune</guid>
+      <category>Claude</category>
+      <pubDate>Mon, 05 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Claude Tag now works in group DMs</title>
       <link>https://claude.com/changelog/claude-tag-group-dms</link>
       <description>You can now add Claude to a Slack group DM and share a task with a few people without creating a channel.</description>
@@ -1316,7 +1439,7 @@
       <pubDate>Tue, 29 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Agent security with Claude Managed Agents and NVIDIA</title>
+      <title>Claude Managed Agents now works with NVIDIA OpenShell</title>
       <link>https://claude.com/changelog/managed-agents-nvidia-openshell</link>
       <description>NVIDIA OpenShell can now serve as the runtime for self-hosted sandboxes in Claude Managed Agents (public beta), controlling what an agent can access and do.</description>
       <guid isPermaLink="false">changelog-managed-agents-nvidia-openshell</guid>
@@ -1470,7 +1593,7 @@
       <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Publish to your organization's library</title>
+      <title>Publish skills and plugins to your organization's library</title>
       <link>https://claude.com/changelog/publish-to-organization-library</link>
       <description>Members on the Team plan can now publish a skill or plugin they built to their organization's library, and the Enterprise plan follows on September 18.</description>
       <guid isPermaLink="false">changelog-publish-to-org</guid>
@@ -1846,7 +1969,7 @@
       <pubDate>Wed, 19 Aug 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Computer use is now generally available</title>
+      <title>Computer use tool is now generally available</title>
       <link>https://claude.com/changelog/computer-use-generally-available</link>
       <description>The computer use tool is now out of beta, with a new toolset version.</description>
       <guid isPermaLink="false">changelog-computer-use-ga</guid>
@@ -2384,15 +2507,6 @@
       <pubDate>Thu, 11 Jun 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Call Claude from Apple's Foundation Models framework</title>
-      <link>https://claude.com/changelog/claude-in-apple-foundation-models</link>
-      <description>A new Swift package, in beta, puts Claude behind the same API as Apple's on-device model.</description>
-      <guid isPermaLink="false">changelog-claude-in-apple-foundation-models</guid>
-      <category>Beta</category>
-      <category>Claude Platform</category>
-      <pubDate>Tue, 09 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Run Claude Managed Agents on a schedule</title>
       <link>https://claude.com/changelog/managed-agents-scheduled-deployments</link>
       <description>Scheduled deployments start a new agent session on a cron schedule, with no scheduler for you to build or host.</description>
@@ -2409,6 +2523,15 @@
       <guid isPermaLink="false">changelog-claude-fable-5-and-mythos-5</guid>
       <category>Generally available</category>
       <category>Claude</category>
+      <category>Claude Platform</category>
+      <pubDate>Tue, 09 Jun 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Call Claude from Apple's Foundation Models framework</title>
+      <link>https://claude.com/changelog/claude-in-apple-foundation-models</link>
+      <description>A new Swift package, in beta, puts Claude behind the same API as Apple's on-device model.</description>
+      <guid isPermaLink="false">changelog-claude-in-apple-foundation-models</guid>
+      <category>Beta</category>
       <category>Claude Platform</category>
       <pubDate>Tue, 09 Jun 2026 00:00:00 +0000</pubDate>
     </item>
