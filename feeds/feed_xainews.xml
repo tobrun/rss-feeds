@@ -8,7 +8,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 06:42:26 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 22:36:54 +0000</lastBuildDate>
+    <item>
+      <title>SpaceXSI named a Leader in the IDC MarketScape for Agentic Coding and Software Engineering</title>
+      <link>https://grok.com/news/idc-marketscape-leader-agentic-coding-software-engineering-technologies</link>
+      <description>IDC MarketScape evaluates 12 vendors comparing product offerings, capabilities and strategies, and current and future market success.</description>
+      <guid isPermaLink="false">https://grok.com/news/idc-marketscape-leader-agentic-coding-software-engineering-technologies</guid>
+      <category>News</category>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>The Total Economic Impact™ of Grok Build</title>
       <link>https://grok.com/news/the-total-economic-impact-of-grok-build</link>
@@ -36,7 +44,7 @@
     <item>
       <title>Cursor is now Grok Build</title>
       <link>https://grok.com/news/cursor-is-now-grok-build</link>
-      <description>Cursor is now Grok Build</description>
+      <description>SpaceXSI’s and Cursor’s coding products come together under the Grok Build brand.</description>
       <guid isPermaLink="false">https://grok.com/news/cursor-is-now-grok-build</guid>
       <category>News</category>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>

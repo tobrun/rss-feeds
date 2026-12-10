@@ -13,7 +13,23 @@
       <link>https://www.perplexity.ai/hub/blog</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 06:41:30 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 22:35:57 +0000</lastBuildDate>
+    <item>
+      <title>What Are MCP Resources? Core Components, Types, and Protocol Methods Explained</title>
+      <link>https://www.perplexity.ai/hub/blog/mcp-resources</link>
+      <description>What Are MCP Resources? Core Components, Types, and Protocol Methods Explained</description>
+      <guid isPermaLink="false">https://www.perplexity.ai/hub/blog/mcp-resources</guid>
+      <category>Blog</category>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Introducing the browser in the Agent API</title>
+      <link>https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api</link>
+      <description>Introducing the browser in the Agent API</description>
+      <guid isPermaLink="false">https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api</guid>
+      <category>Blog</category>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>What is a non-human identity (NHI)? How to govern the #1 identity threat</title>
       <link>https://www.perplexity.ai/hub/blog/non-human-identity</link>
