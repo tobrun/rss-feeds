@@ -8,7 +8,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 10:20:56 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:42:26 +0000</lastBuildDate>
+    <item>
+      <title>The Total Economic Impact™ of Grok Build</title>
+      <link>https://grok.com/news/the-total-economic-impact-of-grok-build</link>
+      <description>Cost Savings and business benefits enabled by Grok Build coding agents.</description>
+      <guid isPermaLink="false">https://grok.com/news/the-total-economic-impact-of-grok-build</guid>
+      <category>News</category>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Migrate to Post-Quantum Cryptography with Grok Build</title>
       <link>https://grok.com/news/post-quantum-migration-with-grok-build</link>
@@ -36,7 +44,7 @@
     <item>
       <title>Building an accounting team with Grok Bot</title>
       <link>https://grok.com/news/grok-bot-accounting</link>
-      <description>Building an accounting team with Grok Bot</description>
+      <description>Five Grok Bots at SpaceXSI each own an accounting job end to end, from provisioning a customer account to collecting payment. They only involve a person when the work needs judgment.</description>
       <guid isPermaLink="false">https://x.ai/news/grok-bot-accounting</guid>
       <category>News</category>
       <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
