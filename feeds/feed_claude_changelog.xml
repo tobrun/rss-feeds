@@ -8,7 +8,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 20:03:13 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 06:05:39 +0000</lastBuildDate>
+    <item>
+      <title>Accept artifact invites with your existing Claude account</title>
+      <link>https://claude.com/changelog/accept-artifact-invites-existing-account</link>
+      <description>You can now accept an artifact invite with your existing Claude account, even if it was sent to an email address you don't use with Claude.</description>
+      <guid isPermaLink="false">changelog-accept-artifact-invites-with-any-account</guid>
+      <category>Claude</category>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Claude Duet is out of research preview</title>
       <link>https://claude.com/changelog/claude-duet-out-of-research-preview</link>
@@ -188,6 +196,14 @@
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Bringing QuickBooks Financial Platform into Claude</title>
+      <link>https://claude.com/changelog/bringing-quickbooks-financial-platform-into-claude</link>
+      <description>Switch to the new Intuit QuickBooks plugin to catch up on your books in Claude, since the older QuickBooks connector stops working in January 2027.</description>
+      <guid isPermaLink="false">changelog-older-quickbooks-connector-retiring</guid>
+      <category>Claude</category>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>New Look is now available in Claude Code for VS Code</title>
       <link>https://claude.com/changelog/vs-code-new-look</link>
       <description>The Claude Code extension for VS Code now has a redesigned chat panel and sessions list, on by default for new installs.</description>
@@ -257,6 +273,15 @@
       <description>Enterprises in approved geographies can now run Claude in their own data center, so inputs and outputs stay on premises.</description>
       <guid isPermaLink="false">changelog-claude-via-aws-ai-factories</guid>
       <category>Claude Platform</category>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude now saves files to SharePoint and OneDrive faster</title>
+      <link>https://claude.com/changelog/claude-saves-files-to-sharepoint-and-onedrive-faster</link>
+      <description>When Claude saves to SharePoint or OneDrive, the Claude app can now supply the file's contents instead of Claude typing them out, so saves finish sooner.</description>
+      <guid isPermaLink="false">changelog-save-to-microsoft-365-faster</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
