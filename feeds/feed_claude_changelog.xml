@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 06:05:39 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 16:03:27 +0000</lastBuildDate>
     <item>
       <title>Accept artifact invites with your existing Claude account</title>
       <link>https://claude.com/changelog/accept-artifact-invites-existing-account</link>
@@ -24,6 +24,15 @@
       <guid isPermaLink="false">changelog-claude-duet-out-of-research-preview</guid>
       <category>Claude</category>
       <category>Claude Duet</category>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Admin API for project tags is now available</title>
+      <link>https://claude.com/changelog/project-tags-admin-api-beta</link>
+      <description>Claude Enterprise organizations can now set project tags from their own systems, in beta, so usage and cost reports group by the codes they already track.</description>
+      <guid isPermaLink="false">changelog-project-tags-admin-api-beta</guid>
+      <category>Beta</category>
+      <category>Claude</category>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -179,6 +188,14 @@
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Custom data retention now covers most Cowork scheduled task runs</title>
+      <link>https://claude.com/changelog/retention-covers-scheduled-task-runs</link>
+      <description>Most Claude Cowork scheduled task runs now follow your chat retention period, or your retention period for all data if that's shorter.</description>
+      <guid isPermaLink="false">changelog-retention-covers-scheduled-task-runs</guid>
+      <category>Claude</category>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>The Plugins page is now available on Enterprise plans</title>
       <link>https://claude.com/changelog/plugins-page-on-enterprise-plans</link>
       <description>Enterprise plans now get one Plugins page for everything you add to Claude, with your own plugins listed first.</description>
@@ -273,6 +290,14 @@
       <description>Enterprises in approved geographies can now run Claude in their own data center, so inputs and outputs stay on premises.</description>
       <guid isPermaLink="false">changelog-claude-via-aws-ai-factories</guid>
       <category>Claude Platform</category>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>People you share Claude Docs with can now export them</title>
+      <link>https://claude.com/changelog/docs-export-any-access</link>
+      <description>People can now export most Claude Docs you share with them at any access level, including people outside your organization.</description>
+      <guid isPermaLink="false">changelog-docs-export-any-access</guid>
+      <category>Claude</category>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -499,6 +524,14 @@
       <description>Claude Ship is now available for GitHub repositories on Team and Enterprise plans. It brings together Code Review, which is already generally available, with PR Steward and Claude Approvals, both in public beta.</description>
       <guid isPermaLink="false">changelog-claude-ship-unblocks-pull-requests</guid>
       <category>Beta</category>
+      <category>Claude Code</category>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Code Mode is now available on cloud providers</title>
+      <link>https://claude.com/changelog/code-mode-on-cloud-providers</link>
+      <description>You can now try Code Mode, an experimental feature, in Claude Code terminal sessions on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry, and Claude Platform on AWS.</description>
+      <guid isPermaLink="false">changelog-code-mode-on-cloud-providers</guid>
       <category>Claude Code</category>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -1707,6 +1740,14 @@
       <guid isPermaLink="false">changelog-managed-agents-auto-permission-policy</guid>
       <category>Claude Platform</category>
       <category>Claude Managed Agents</category>
+      <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Auto-delete idle sessions in Claude Desktop on third-party (3P)</title>
+      <link>https://claude.com/changelog/desktop-3p-session-retention</link>
+      <description>Admins of Claude Desktop on third-party (3P) can now choose how many days idle sessions stay on people's devices before they're deleted.</description>
+      <guid isPermaLink="false">changelog-desktop-3p-session-retention</guid>
+      <category>Claude</category>
       <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
