@@ -8,7 +8,51 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 14:03:28 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 22:03:00 +0000</lastBuildDate>
+    <item>
+      <title>Home is now available in Organization settings</title>
+      <link>https://claude.com/changelog/home-in-organization-settings</link>
+      <description>Home puts next steps for your organization on one page.</description>
+      <guid isPermaLink="false">changelog-home-in-organization-settings</guid>
+      <category>Claude</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Plugins API is now generally available</title>
+      <link>https://claude.com/changelog/plugins-api-is-generally-available</link>
+      <description>Claude Enterprise admins can now manage their organization's plugins from their own tools and release pipelines with the generally available Plugins API.</description>
+      <guid isPermaLink="false">changelog-plugins-api-is-generally-available</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Move chats into projects</title>
+      <link>https://claude.com/changelog/move-chats-into-projects</link>
+      <description>You can now move your own chats into your private projects, in beta on Pro, Max, and Ultra plans.</description>
+      <guid isPermaLink="false">changelog-move-chats-into-projects</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ask Claude for a Home Screen widget</title>
+      <link>https://claude.com/changelog/home-screen-widgets-from-claude</link>
+      <description>In the Claude app for iPhone, iPad, and Android, you can now ask Claude for a personal Home Screen widget, in beta on Pro, Max, and Ultra plans.</description>
+      <guid isPermaLink="false">changelog-home-screen-widgets-from-claude</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Model router now available in beta</title>
+      <link>https://claude.com/changelog/auto-model-router-beta</link>
+      <description>Admins at eligible Claude Enterprise organizations can now turn on Auto, a model router in beta that picks the model and effort level for each new chat in the unified Claude experience.</description>
+      <guid isPermaLink="false">changelog-auto-model-router-beta</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Ask about your VS Code terminal</title>
       <link>https://claude.com/changelog/vs-code-reads-terminal-and-tabs</link>
@@ -45,6 +89,25 @@
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Request full Microsoft 365 files</title>
+      <link>https://claude.com/changelog/request-full-microsoft-365-files</link>
+      <description>In Claude apps that can save files, Claude can now ask for the full file from Microsoft 365, not just its text.</description>
+      <guid isPermaLink="false">changelog-microsoft-365-connector-gets-original-files</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Tags on chats and sessions are now in beta</title>
+      <link>https://claude.com/changelog/tags-on-chats-and-sessions-beta</link>
+      <description>Claude Enterprise users can now tag a chat, Claude Code session, or Cowork task with a cost code, in beta.</description>
+      <guid isPermaLink="false">changelog-tags-on-chats-and-sessions-beta</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <category>Claude Code</category>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Accept artifact invites with your existing Claude account</title>
       <link>https://claude.com/changelog/accept-artifact-invites-existing-account</link>
       <description>You can now accept an artifact invite with your existing Claude account, even if it was sent to an email address you don't use with Claude.</description>
@@ -66,6 +129,22 @@
       <link>https://claude.com/changelog/new-menu-in-organization-settings</link>
       <description>On Team and Enterprise plans, the Organization settings menu now has collapsible sections, with search and a notifications bell at the top of the page.</description>
       <guid isPermaLink="false">changelog-new-menu-in-organization-settings</guid>
+      <category>Claude</category>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>SharePoint lists and OneNote now in Claude Desktop on third-party (3P)</title>
+      <link>https://claude.com/changelog/desktop-sharepoint-onenote</link>
+      <description>For organizations that route Claude Desktop through their own inference provider, the built-in Microsoft 365 connector now works with SharePoint lists and HTML pages, OneNote, and sharing links, as its permission settings allow.</description>
+      <guid isPermaLink="false">changelog-desktop-sharepoint-onenote</guid>
+      <category>Claude</category>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Desktop adds new AWS and Google Cloud providers</title>
+      <link>https://claude.com/changelog/desktop-two-new-inference-providers</link>
+      <description>Organizations that run Claude Desktop on third-party (3P) can now choose Claude Platform on AWS or Claude Models on Google Cloud (Anthropic managed) as their inference provider.</description>
+      <guid isPermaLink="false">changelog-desktop-two-new-inference-providers</guid>
       <category>Claude</category>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
@@ -159,6 +238,14 @@
       <description>Starting December 9, off-by-default Microsoft 365 write tools will gradually turn on with Always ask where the connector was first added before November 9.</description>
       <guid isPermaLink="false">changelog-microsoft-365-write-tools-turning-on</guid>
       <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Mobile restrictions cover browsers, notifications, and calls</title>
+      <link>https://claude.com/changelog/mobile-restrictions-cover-browsers</link>
+      <description>The mobile access setting for Team and Enterprise plans now also covers claude.ai in mobile browsers, push notifications, and Claude Duet voice calls.</description>
+      <guid isPermaLink="false">changelog-mobile-restrictions-cover-browsers</guid>
       <category>Claude</category>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
@@ -278,6 +365,15 @@
       <guid isPermaLink="false">changelog-inference-hooks-check-uploaded-files</guid>
       <category>Beta</category>
       <category>Claude</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Computer use in Claude Code is now in beta on Team and Enterprise</title>
+      <link>https://claude.com/changelog/computer-use-in-claude-code-team-enterprise</link>
+      <description>In Claude Code, you can now direct Claude to click and type in desktop apps you approve, in a beta rolling out on Team and Enterprise plans.</description>
+      <guid isPermaLink="false">changelog-computer-use-in-claude-code-team-enterprise</guid>
+      <category>Beta</category>
+      <category>Claude Code</category>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
