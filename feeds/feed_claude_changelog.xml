@@ -8,7 +8,52 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 04:03:28 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 22:03:05 +0000</lastBuildDate>
+    <item>
+      <title>Claude profiles now available on Max plans</title>
+      <link>https://claude.com/changelog/claude-profiles-on-max-plans</link>
+      <description>Claude profiles and usernames, in beta, now come with Max plans as well as Ultra, so Max subscribers can set up their own profile.</description>
+      <guid isPermaLink="false">changelog-claude-profiles-on-max-plans</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>/buddy is back</title>
+      <link>https://claude.com/changelog/buddy-is-now-available-in-claude-code</link>
+      <description>Now hatching on Pro, Max, and Ultra accounts through Jan 3.</description>
+      <guid isPermaLink="false">changelog-buddy-is-now-available-in-claude-code</guid>
+      <category>Generally available</category>
+      <category>Claude Code</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Salesforce in Claude is now generally available</title>
+      <link>https://claude.com/changelog/salesforce-in-claude-is-generally-available</link>
+      <description>Salesforce in Claude is now generally available on Team and Enterprise plans, with new skills for Marketing, Revenue Cloud, and B2B Commerce.</description>
+      <guid isPermaLink="false">changelog-salesforce-in-claude-is-generally-available</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>SSH sessions in Claude Desktop are now generally available</title>
+      <link>https://claude.com/changelog/ssh-sessions-in-claude-desktop-are-generally-available</link>
+      <description>SSH sessions in Claude Desktop's Code tab are now generally available, so you can run Claude Code on a remote machine you manage.</description>
+      <guid isPermaLink="false">changelog-ssh-sessions-in-claude-desktop-are-generally-available</guid>
+      <category>Generally available</category>
+      <category>Claude Code</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>MCP events are now in beta in Claude Code</title>
+      <link>https://claude.com/changelog/mcp-event-subscriptions-in-claude-code</link>
+      <description>We’re testing a way for Claude Code to react to events from MCP servers, and we’d like your feedback.</description>
+      <guid isPermaLink="false">changelog-mcp-event-subscriptions-in-claude-code</guid>
+      <category>Beta</category>
+      <category>Claude Code</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Claude Design is now built into Claude</title>
       <link>https://claude.com/changelog/claude-design-built-into-claude</link>
@@ -145,6 +190,14 @@
       <link>https://claude.com/changelog/desktop-sharepoint-onenote</link>
       <description>For organizations that route Claude Desktop through their own inference provider, the built-in Microsoft 365 connector now works with SharePoint lists and HTML pages, OneNote, and sharing links, as its permission settings allow.</description>
       <guid isPermaLink="false">changelog-desktop-sharepoint-onenote</guid>
+      <category>Claude</category>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Memory controls for Claude Desktop on third-party (3P)</title>
+      <link>https://claude.com/changelog/desktop-turn-off-memory</link>
+      <description>If your organization sends Claude Desktop's inference through a provider it configures, admins can now turn off Claude's memory outside Code.</description>
+      <guid isPermaLink="false">changelog-desktop-turn-off-memory</guid>
       <category>Claude</category>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
