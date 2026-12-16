@@ -13,7 +13,15 @@
       <link>https://www.perplexity.ai/hub/blog</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 22:33:22 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 16:34:23 +0000</lastBuildDate>
+    <item>
+      <title>Perplexity integrates with CrowdStrike Falcon for added sandbox visibility</title>
+      <link>https://www.perplexity.ai/hub/blog/crowdstrike-falcon-adds-sandbox-visibility</link>
+      <description>Perplexity integrates with CrowdStrike Falcon for added sandbox visibility</description>
+      <guid isPermaLink="false">https://www.perplexity.ai/hub/blog/crowdstrike-falcon-adds-sandbox-visibility</guid>
+      <category>Blog</category>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>9 Best No-Code AI Agent Builders and How to Pick One</title>
       <link>https://www.perplexity.ai/hub/blog/no-code-ai-agent-builder</link>
