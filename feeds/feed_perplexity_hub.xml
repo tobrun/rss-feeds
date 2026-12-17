@@ -13,12 +13,36 @@
       <link>https://www.perplexity.ai/hub/blog</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 16:34:23 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:40:15 +0000</lastBuildDate>
+    <item>
+      <title>Perplexity Guardian 1 Decider for cybersecurity</title>
+      <link>https://www.perplexity.ai/hub/blog/perplexity-guardian-1-decider-for-cybersecurity</link>
+      <description>Perplexity Guardian 1 Decider for cybersecurity</description>
+      <guid isPermaLink="false">https://www.perplexity.ai/hub/blog/perplexity-guardian-1-decider-for-cybersecurity</guid>
+      <category>Blog</category>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Hydra: Scaling multi-agent reinforcement learning for research</title>
+      <link>https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research</link>
+      <description>Hydra: Scaling multi-agent reinforcement learning for research</description>
+      <guid isPermaLink="false">https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research</guid>
+      <category>Blog</category>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Perplexity integrates with CrowdStrike Falcon for added sandbox visibility</title>
       <link>https://www.perplexity.ai/hub/blog/crowdstrike-falcon-adds-sandbox-visibility</link>
       <description>Perplexity integrates with CrowdStrike Falcon for added sandbox visibility</description>
       <guid isPermaLink="false">https://www.perplexity.ai/hub/blog/crowdstrike-falcon-adds-sandbox-visibility</guid>
+      <category>Blog</category>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Context poisoning: why AI chats go wrong and how to recover</title>
+      <link>https://www.perplexity.ai/hub/blog/context-poisoning</link>
+      <description>Context poisoning: why AI chats go wrong and how to recover</description>
+      <guid isPermaLink="false">https://www.perplexity.ai/hub/blog/context-poisoning</guid>
       <category>Blog</category>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
