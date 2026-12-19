@@ -8,7 +8,61 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 02:04:14 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 01:03:14 +0000</lastBuildDate>
+    <item>
+      <title>Staying in the loop: Measuring human oversight of agent-mediated AI research</title>
+      <link>https://openai.com/index/human-oversight-of-ai-research</link>
+      <description>&lt;p&gt;OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://openai.com/index/human-oversight-of-ai-research</guid>
+      <category>Research</category>
+      <pubDate>Fri, 18 Dec 2026 11:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Introducing GPT-Live-1.2 with full-duplex video</title>
+      <link>https://openai.com/index/introducing-gpt-live-1-2</link>
+      <description>&lt;p&gt;GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://openai.com/index/introducing-gpt-live-1-2</guid>
+      <category>Release</category>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How we built Intelligent UI in ChatGPT</title>
+      <link>https://openai.com/index/how-we-built-intelligent-ui</link>
+      <description>&lt;p&gt;Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://openai.com/index/how-we-built-intelligent-ui</guid>
+      <category>Engineering</category>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Market beyond your means</title>
+      <link>https://openai.com/index/market-beyond-your-means</link>
+      <description>&lt;p&gt;Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://openai.com/index/market-beyond-your-means</guid>
+      <category>Product</category>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>From better models to faster inference with Etched</title>
+      <link>https://openai.com/index/faster-inference-with-etched</link>
+      <description>&lt;p&gt;OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://openai.com/index/faster-inference-with-etched</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Qodo reviews code 1.5x as fast with 50% fewer tokens</title>
+      <link>https://openai.com/business/customer-stories/qodo</link>
+      <description>&lt;p&gt;GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://openai.com/business/customer-stories/qodo</guid>
+      <category>Startup</category>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How a small wealth firm puts ChatGPT, Codex, and dots to work</title>
+      <link>https://openai.com/business/customer-stories/abundance-wealth-counselors</link>
+      <description>&lt;p&gt;Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://openai.com/business/customer-stories/abundance-wealth-counselors</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Global post-election report</title>
       <link>https://openai.com/index/global-post-election-report</link>
@@ -8133,7 +8187,7 @@
       <link>https://openai.com/index/sharing-the-latest-model-spec</link>
       <description>Sharing the latest Model Spec</description>
       <guid isPermaLink="false">https://openai.com/index/sharing-the-latest-model-spec</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Wed, 12 Feb 2025 13:00:00 +0000</pubDate>
     </item>
     <item>
@@ -9913,7 +9967,7 @@ Stack Overflow and OpenAI today announced a new API partnership that will empowe
     <item>
       <title>ChatGPT can now see, hear, and speak</title>
       <link>https://openai.com/index/chatgpt-can-now-see-hear-and-speak</link>
-      <description>ChatGPT can now see, hear, and speak</description>
+      <description>&lt;p&gt;We are beginning to roll out new voice and image capabilities in ChatGPT. They offer a new, more intuitive type of interface by allowing you to have a voice conversation or show ChatGPT what you’re talking about.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/chatgpt-can-now-see-hear-and-speak</guid>
       <category>Product</category>
       <pubDate>Mon, 25 Sep 2023 07:00:00 +0000</pubDate>

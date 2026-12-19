@@ -8,7 +8,59 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:06:48 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 22:02:24 +0000</lastBuildDate>
+    <item>
+      <title>The self-hosted Agent Proxy for Claude Code is now available in beta</title>
+      <link>https://claude.com/changelog/proxy-for-self-hosted-claude-code</link>
+      <description>The self-hosted Agent Proxy for Claude Code is now in beta, and it lets sessions on your self-hosted runners use your internal APIs and tools without being given your services' credentials.</description>
+      <guid isPermaLink="false">changelog-proxy-for-self-hosted-claude-code</guid>
+      <category>Beta</category>
+      <category>Claude Code</category>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Saved logins for Claude's browser tasks</title>
+      <link>https://claude.com/changelog/saved-logins-for-browser-tasks</link>
+      <description>You can now save a login once, and on later visits Claude's cloud browser can sign in to that site for you.</description>
+      <guid isPermaLink="false">changelog-in-claude-s-cloud-browser</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Auto mode changes on February 16, 2027</title>
+      <link>https://claude.com/changelog/auto-mode-changes-february-16</link>
+      <description>Update your Claude products and check any gateway you use before February 16, 2027, to keep using auto mode.</description>
+      <guid isPermaLink="false">changelog-claude-code-auto-mode-changes-january-15</guid>
+      <category>Deprecated</category>
+      <category>Claude Code</category>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>You can now enter PINs and API keys in a secure form</title>
+      <link>https://claude.com/changelog/secure-form-pins-and-api-keys</link>
+      <description>During a browser task, you can now enter PINs and API keys in a secure form instead of the chat.</description>
+      <guid isPermaLink="false">changelog-secure-form-pins-and-api-keys</guid>
+      <category>Claude</category>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Have Claude find verification codes on Team plans</title>
+      <link>https://claude.com/changelog/claude-finds-verification-codes</link>
+      <description>On Team plans, Claude can now find a two-step verification code during a browser task and fill it once you give your OK.</description>
+      <guid isPermaLink="false">changelog-claude-finds-verification-codes</guid>
+      <category>Claude</category>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Project tags is now generally available</title>
+      <link>https://claude.com/changelog/project-tags-is-now-generally-available</link>
+      <description>Project tags is now generally available for eligible Claude Enterprise organizations, so you can tag projects, chats, and sessions with codes your organization already uses and see most of their spend by tag.</description>
+      <guid isPermaLink="false">changelog-project-tags-is-now-generally-available</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Claude Sheets is now generally available</title>
       <link>https://claude.com/changelog/claude-sheets-is-generally-available</link>
@@ -68,6 +120,33 @@
       <link>https://claude.com/changelog/dictate-with-quick-write</link>
       <description>Quick write, now rolling out in beta, lets you dictate with Claude in other apps on macOS, Windows, and Linux (X11), and what you say is typed where your cursor is.</description>
       <guid isPermaLink="false">changelog-dictate-with-claude-in-other-mac-apps</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude can now translate conversations out loud</title>
+      <link>https://claude.com/changelog/claude-translates-face-to-face-conversations</link>
+      <description>With live translation, now in beta, you and someone who speaks another language can share one phone, and Claude translates out loud for both of you.</description>
+      <guid isPermaLink="false">changelog-claude-translates-face-to-face-conversations</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Usage and estimated spend views are now available in Claude for Government</title>
+      <link>https://claude.com/changelog/government-usage-and-spend-views</link>
+      <description>Organization Owners in Claude for Government can now see usage and estimated spend, and pull the same figures through the Analytics API, both in beta.</description>
+      <guid isPermaLink="false">changelog-government-usage-and-spend-views</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>More voice and dictation languages</title>
+      <link>https://claude.com/changelog/more-voice-and-dictation-languages</link>
+      <description>Voice mode and dictation now work in more languages, in beta on all plans.</description>
+      <guid isPermaLink="false">changelog-more-voice-and-dictation-languages</guid>
       <category>Beta</category>
       <category>Claude</category>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
@@ -149,6 +228,14 @@
       <link>https://claude.com/changelog/desktop-3p-mcp-file-transfers</link>
       <description>In Claude Desktop on third-party (3P), you can now send files to the HTTP servers among your managed Model Context Protocol (MCP) servers and save the files they return.</description>
       <guid isPermaLink="false">changelog-desktop-3p-mcp-file-transfers</guid>
+      <category>Claude</category>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Web search turns on by default</title>
+      <link>https://claude.com/changelog/web-search-on-by-default</link>
+      <description>On January 15, 2027, web search turns on for existing Enterprise organizations that haven't saved a setting for it.</description>
+      <guid isPermaLink="false">changelog-web-search-on-by-default</guid>
       <category>Claude</category>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
@@ -276,6 +363,14 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Your library is now available</title>
+      <link>https://claude.com/changelog/your-library</link>
+      <description>Your library now keeps chats and artifacts together on Free, Pro, Max, and Ultra plans, on the web and Claude Desktop.</description>
+      <guid isPermaLink="false">changelog-your-library</guid>
+      <category>Claude</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Ask about your VS Code terminal</title>
       <link>https://claude.com/changelog/vs-code-reads-terminal-and-tabs</link>
       <description>You can now ask Claude why a build failed in VS Code without copying the terminal output into your prompt.</description>
@@ -316,6 +411,15 @@
       <description>In Claude apps that can save files, Claude can now ask for the full file from Microsoft 365, not just its text.</description>
       <guid isPermaLink="false">changelog-microsoft-365-connector-gets-original-files</guid>
       <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Give Claude tasks in voice mode</title>
+      <link>https://claude.com/changelog/request-work-in-voice-mode</link>
+      <description>In voice mode, you can now ask Claude to make or update documents, presentations, and spreadsheets, and keep talking while it works.</description>
+      <guid isPermaLink="false">changelog-request-work-in-voice-mode</guid>
+      <category>Beta</category>
       <category>Claude</category>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     </item>
