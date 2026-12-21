@@ -8,7 +8,85 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:02:34 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 22:02:22 +0000</lastBuildDate>
+    <item>
+      <title>You can now choose a model and effort level in Claude Duet</title>
+      <link>https://claude.com/changelog/choose-claude-duet-model-on-more-plans</link>
+      <description>Pick a model and effort level for Claude Duet on Pro, Max, and Ultra plans and, where your organization allows it, on Team plans.</description>
+      <guid isPermaLink="false">changelog-choose-claude-duet-model-on-more-plans</guid>
+      <category>Claude</category>
+      <category>Claude Duet</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Better time estimates in Claude Opus 5.6 and Claude Sonnet 5.6</title>
+      <link>https://claude.com/changelog/better-time-estimates</link>
+      <description>Claude Opus 5.6 and Claude Sonnet 5.6 now give more realistic estimates of how long their own work will take.</description>
+      <guid isPermaLink="false">changelog-better-time-estimates</guid>
+      <category>Claude Platform</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Opus 5.6 requires data retention by default</title>
+      <link>https://claude.com/changelog/claude-opus-5-6-data-retention</link>
+      <description>If you have zero data retention (ZDR), check whether you're eligible to keep it before switching.</description>
+      <guid isPermaLink="false">changelog-claude-opus-5-6-data-retention</guid>
+      <category>Claude Platform</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Thinking is always on in Claude Sonnet 5.6</title>
+      <link>https://claude.com/changelog/claude-sonnet-5-6-thinking-always-on</link>
+      <description>Claude Sonnet 5.6 always has thinking on, so update any requests that skip up-front thinking before you switch.</description>
+      <guid isPermaLink="false">changelog-claude-sonnet-5-6-thinking-always-on</guid>
+      <category>Claude Platform</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Structured outputs change on Claude Opus 5.6 and Claude Sonnet 5.6</title>
+      <link>https://claude.com/changelog/structured-outputs-v2</link>
+      <description>Structured outputs no longer guarantee a schema match on Claude Opus 5.6 and Claude Sonnet 5.6, so update your app before you switch models.</description>
+      <guid isPermaLink="false">changelog-structured-outputs-v2</guid>
+      <category>Claude Platform</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Thinking summaries no longer stream on Claude Opus 5.6 and Claude Sonnet 5.6</title>
+      <link>https://claude.com/changelog/thinking-summaries-no-longer-stream</link>
+      <description>On Claude Opus 5.6 and Claude Sonnet 5.6, each summary of Claude's thinking now arrives all at once.</description>
+      <guid isPermaLink="false">changelog-thinking-summaries-no-longer-stream</guid>
+      <category>Claude Platform</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Introducing Claude 3D Builds, now in beta</title>
+      <link>https://claude.com/changelog/design-3d-parts-in-claude</link>
+      <description>Describe an object you want to make, and Claude designs a 3D model you can refine, test, and build.</description>
+      <guid isPermaLink="false">changelog-design-3d-parts-in-claude</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Opus 5.6 and Claude Sonnet 5.6</title>
+      <link>https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6</link>
+      <description>Claude Opus 5.6 and Claude Sonnet 5.6, smarter models for everyday coding and professional work, are now available.</description>
+      <guid isPermaLink="false">changelog-claude-opus-5-6-and-sonnet-5-6</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <category>Claude Platform</category>
+      <category>Claude Code</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Admin API now returns Claude Academy enrollments</title>
+      <link>https://claude.com/changelog/academy-enrollments-in-the-admin-api</link>
+      <description>Through the Admin API, eligible Claude Enterprise organizations can now read their current members' Claude Academy enrollments, status, and completion dates for courses that count toward the organization.</description>
+      <guid isPermaLink="false">changelog-academy-enrollments-in-the-admin-api</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Also shipped this week: December 14–18</title>
       <link>https://claude.com/changelog/also-shipped-december-14-2026</link>
